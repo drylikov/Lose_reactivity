@@ -1,9 +1,7 @@
 # Lose reactivity
 
 <p>
-  <a href="https://github.com/drylikov/Lose_reactivity/actions/workflows/ci.yml">
-    <img src="https://github.com/drylikov/Lose_reactivity/actions/workflows/ci.yml/badge.svg?branch=drylikov" alt="CI" />
-  </a>
+
   <a href="./LICENSE">
     <img src="https://img.shields.io/badge/License-MIT-blue.svg" alt="License: MIT" />
   </a>
