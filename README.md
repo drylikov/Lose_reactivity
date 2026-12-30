@@ -1,4 +1,3 @@
-
 # Lose_reactivity
 
 <p>
