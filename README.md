@@ -1,4 +1,4 @@
-# Lose_reactivity
+# Lose reactivity
 
 <p>
   <a href="https://github.com/drylikov/Lose_reactivity/actions/workflows/ci.yml">
