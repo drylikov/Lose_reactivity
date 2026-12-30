@@ -123,7 +123,6 @@
 
 
 
-
 # Avoid losing reactivity in your Vue 3 applications.
 
 > **Note**
